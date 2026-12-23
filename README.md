@@ -9,23 +9,11 @@
   <a href="mailto:cihanozden.resmi@gmail.com"><b>E-posta</b></a>
 </p>
 
-Sistemlerin nasıl çalıştığını anlamayı ve onları optimize etmeyi seviyorum. Şu sıralar aviyonik sistemler, gömülü yazılımlar ve temelden yapay zekâ mimarileri üzerine çalışıyorum. Hedefim, donanım ile yazılımın kesiştiği noktada güvenli ve yüksek performanslı sistemler kurmak.
+Sistemlerin nasıl çalıştığını anlamayı ve onları optimize etmeyi seviyorum. Şu sıralar gömülü yazılımlar ve temelden yapay zekâ mimarileri üzerine çalışıyorum. Hedefim, donanım ile yazılımın kesiştiği noktada güvenli ve yüksek performanslı sistemler kurmak.
 
 ## Projeler
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/CihanOzden9/Avionics">Avionics</a></h3>
-      <p>Model roket için uçuş bilgisayarı ve yer alıcısı kodları. GPS, basınç ve ivme verisini LoRa üzerinden aktarır.</p>
-      <p><code>C++</code> <code>Arduino</code> <code>LoRa</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/CihanOzden9/TARS">TARS</a></h3>
-      <p>Gömülü sistemler ve roket aviyoniği sorularını yanıtlayan, yerelde çalışan yapay zekâ asistanı.</p>
-      <p><code>Python</code> <code>Ollama</code> <code>ChromaDB</code> <code>RAG</code></p>
-    </td>
-  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/CihanOzden9/ForensicDD">ForensicDD</a></h3>
@@ -36,6 +24,18 @@ Sistemlerin nasıl çalıştığını anlamayı ve onları optimize etmeyi seviy
       <h3><a href="https://github.com/CihanOzden9/Deep-Root">Deep Root</a></h3>
       <p>Sunucu loglarını ayrıştırıp yerel LLM ile kök neden analizi yapan ve Türkçe HTML raporu üreten CLI aracı.</p>
       <p><code>Python</code> <code>Ollama</code> <code>CLI</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/CihanOzden9/TARS">TARS</a></h3>
+      <p>Gömülü sistemler ve elektronik sorularını yanıtlayan, yerelde çalışan yapay zekâ asistanı.</p>
+      <p><code>Python</code> <code>Ollama</code> <code>ChromaDB</code> <code>RAG</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/CihanOzden9/TWOF">TWOF</a></h3>
+      <p>Finans haberlerinin duygusunu ölçüp hisse getirileriyle ilişkisini inceleyen veri bilimi projesi.</p>
+      <p><code>Python</code> <code>NLP</code> <code>Veri bilimi</code></p>
     </td>
   </tr>
   <tr>
