@@ -16,38 +16,26 @@ Sistemlerin nasıl çalıştığını anlamayı ve onları optimize etmeyi seviy
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/CihanOzden9/ForensicDD">ForensicDD</a></h3>
-      <p>Uzak Linux sunucularından SSH ile disk ve RAM imajı alan, bütünlüğü SHA-256 ile doğrulayan adli bilişim aracı.</p>
-      <p><code>Python</code> <code>SSH</code> <code>customtkinter</code></p>
-    </td>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/CihanOzden9/Deep-Root">Deep Root</a></h3>
       <p>Sunucu loglarını ayrıştırıp yerel LLM ile kök neden analizi yapan ve Türkçe HTML raporu üreten CLI aracı.</p>
       <p><code>Python</code> <code>Ollama</code> <code>CLI</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/CihanOzden9/TARS">TARS</a></h3>
-      <p>Gömülü sistemler ve elektronik sorularını yanıtlayan, yerelde çalışan yapay zekâ asistanı.</p>
-      <p><code>Python</code> <code>Ollama</code> <code>ChromaDB</code> <code>RAG</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/CihanOzden9/TWOF">TWOF</a></h3>
-      <p>Finans haberlerinin duygusunu ölçüp hisse getirileriyle ilişkisini inceleyen veri bilimi projesi.</p>
-      <p><code>Python</code> <code>NLP</code> <code>Veri bilimi</code></p>
+      <h3><a href="https://github.com/CihanOzden9/ForensicDD">ForensicDD</a></h3>
+      <p>Uzak Linux sunucularından SSH ile disk ve RAM imajı alan, bütünlüğü SHA-256 ile doğrulayan adli bilişim aracı.</p>
+      <p><code>Python</code> <code>SSH</code> <code>customtkinter</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/CihanOzden9/BMO">BMO</a></h3>
-      <p>OLED ekranda göz kırpan, etrafına bakan ve arada kızan ESP32 robot yüzü.</p>
-      <p><code>C++</code> <code>ESP32</code> <code>OLED</code></p>
+      <h3><a href="https://github.com/pingdotgg/t3code">T3 Code</a></h3>
+      <p>Claude Code ve Codex gibi kodlama ajanlarını yöneten açık kaynak uygulama. İki düzeltmeyle katkı verdim.</p>
+      <p><code>TypeScript</code> <code>Açık kaynak</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/CihanOzden9/Whatsapp_For_Ubuntu">WhatsApp for Linux</a></h3>
-      <p>WhatsApp Web'i kendi penceresinde açan ve sistem tepsisinde çalışan masaüstü uygulaması.</p>
-      <p><code>Tauri</code> <code>Rust</code> <code>Linux</code></p>
+      <h3><a href="https://github.com/CihanOzden9/LeetcodeProblems">LeetCode</a></h3>
+      <p>Algoritma ve veri yapıları pratiği için çözdüğüm LeetCode soruları.</p>
+      <p><code>Python</code> <code>Algoritmalar</code></p>
     </td>
   </tr>
 </table>
