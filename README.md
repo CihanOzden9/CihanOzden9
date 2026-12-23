@@ -1,69 +1,66 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Cihan%20Özden&fontSize=70&animation=fadeIn" width="100%" />
-
-  <h3>🚀 Software Engineering Student | Low-Level & AI Developer</h3>
-
-  <p>
-    <em>Sistemlerin çalışma mantığına odaklanan, düşük seviyeli programlama ve yapay zeka tutkunu.</em>
-  </p>
-
-  <a href="https://www.linkedin.com/in/cihanözden"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://instagram.com/techno.10gic"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="mailto:cihanozden.resmi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</div>
-
----
-
-### ⚡ Hakkımda
-
-Yazılım mühendisliği öğrencisi olarak teknolojinin hem mutfağına (Low-Level) hem de geleceğine (AI) odaklanıyorum. Sistemlerin nasıl çalıştığını anlamak ve onları optimize etmek temel motivasyonum.
-
-- 🔭 **Şu An:** Aviyonik sistemler, gömülü yazılımlar ve temelden yapay zeka mimarileri üzerine çalışıyorum.
-- 🎯 **İlgi Alanları:** Gömülü Sistemler, AI & Deep Learning ve Siber Güvenlik.
-- 🌱 **Vizyon:** Donanım ile yazılımın kesiştiği noktada güvenli ve yüksek performanslı sistemler inşa etmek.
-- 💬 **Soru Sorun:** Assembly, C++, Python ve Microcontrollers hakkında konuşmayı severim.
-
-### 🛠️ Tech Universe
-
-<p align="left">
-  <strong>Languages & Low-Level</strong><br>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,cs,javascript" />
-</p>
-
-<p align="left">
-  <strong>Embedded & AI Tools</strong><br>
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,numpy" />
-</p>
-
-<p align="left">
-  <strong>Environment & Others</strong><br>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman" />
-</p>
-
----
-
-### 🔍 Focus Areas
-
-<div align="left">
-  <img src="https://img.shields.io/badge/Embedded_Systems-FFB000?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-00d1ff?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cyber_Security-E94560?style=for-the-badge&logo=hackthebox&logoColor=white" />
-  <img src="https://img.shields.io/badge/Logic_&_Science-4CAF50?style=for-the-badge&logo=micro-soft-academic&logoColor=white" />
-</div>
-
----
-
-### 📊 GitHub İstatistikleri
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Cihan Özden, yazılım mühendisliği öğrencisi. Gömülü sistemler, yapay zekâ, siber güvenlik." width="100%">
+</picture>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CihanOzden9&show_icons=true&theme=tokyonight&hide_border=true&title_color=00d1ff&icon_color=00d1ff&text_color=ffffff" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CihanOzden9&layout=compact&theme=tokyonight&hide_border=true&title_color=00d1ff&text_color=ffffff" height="165" />
+  <a href="https://www.linkedin.com/in/cihanözden"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/techno.10gic"><b>Instagram</b></a> &nbsp;·&nbsp;
+  <a href="mailto:cihanozden.resmi@gmail.com"><b>E-posta</b></a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CihanOzden9&theme=react-dark&hide_border=true&bg_color=0D1117" width="100%" />
-</p>
+Sistemlerin nasıl çalıştığını anlamayı ve onları optimize etmeyi seviyorum. Şu sıralar aviyonik sistemler, gömülü yazılımlar ve temelden yapay zekâ mimarileri üzerine çalışıyorum. Hedefim, donanım ile yazılımın kesiştiği noktada güvenli ve yüksek performanslı sistemler kurmak.
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=CihanOzden9&color=00d1ff&style=flat-square&label=PROFILE+VIEWS" />
-</div>
+## Projeler
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/CihanOzden9/Avionics">Avionics</a></h3>
+      <p>Model roket için uçuş bilgisayarı ve yer alıcısı kodları. GPS, basınç ve ivme verisini LoRa üzerinden aktarır.</p>
+      <p><code>C++</code> <code>Arduino</code> <code>LoRa</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/CihanOzden9/TARS">TARS</a></h3>
+      <p>Gömülü sistemler ve roket aviyoniği sorularını yanıtlayan, yerelde çalışan yapay zekâ asistanı.</p>
+      <p><code>Python</code> <code>Ollama</code> <code>ChromaDB</code> <code>RAG</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/CihanOzden9/ForensicDD">ForensicDD</a></h3>
+      <p>Uzak Linux sunucularından SSH ile disk ve RAM imajı alan, bütünlüğü SHA-256 ile doğrulayan adli bilişim aracı.</p>
+      <p><code>Python</code> <code>SSH</code> <code>customtkinter</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/CihanOzden9/Deep-Root">Deep Root</a></h3>
+      <p>Sunucu loglarını ayrıştırıp yerel LLM ile kök neden analizi yapan ve Türkçe HTML raporu üreten CLI aracı.</p>
+      <p><code>Python</code> <code>Ollama</code> <code>CLI</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/CihanOzden9/BMO">BMO</a></h3>
+      <p>OLED ekranda göz kırpan, etrafına bakan ve arada kızan ESP32 robot yüzü.</p>
+      <p><code>C++</code> <code>ESP32</code> <code>OLED</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/CihanOzden9/Whatsapp_For_Ubuntu">WhatsApp for Linux</a></h3>
+      <p>WhatsApp Web'i kendi penceresinde açan ve sistem tepsisinde çalışan masaüstü uygulaması.</p>
+      <p><code>Tauri</code> <code>Rust</code> <code>Linux</code></p>
+    </td>
+  </tr>
+</table>
+
+## Açık kaynak
+
+**[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** projesine Türkçe karakter düzeltmeleriyle katkı verdim, ikisi de `main`'e alındı:
+
+- [#63285](https://github.com/pingdotgg/t3code/pull/63285): Türkçe telefonlarda İngilizce başlıklar artık "PİNNED" gibi hatalı büyük harfle görünmüyor.
+- [#63231](https://github.com/pingdotgg/t3code/pull/63231): Sesli okuma modeli araması, Türkçe sistemlerde adında "i" geçen modelleri de buluyor.
+
+## Kullandıklarım
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,cs,ts,js,arduino,raspberrypi,linux,opencv,docker,git,postman&perline=13" alt="C, C++, Python, C#, TypeScript, JavaScript, Arduino, Raspberry Pi, Linux, OpenCV, Docker, Git, Postman">
+
+Assembly, C++, Python ya da mikrodenetleyiciler hakkında konuşmak istersen [bana yaz](mailto:cihanozden.resmi@gmail.com).
